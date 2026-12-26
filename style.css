@@ -12,7 +12,7 @@
   display: inline;
 }
 
-/* ── css/base.css ── */
+/* ── Section: base ── */
 /* ── Reset & Global ── */
 *,
 *::before,
@@ -85,7 +85,7 @@ video::-webkit-media-controls-enclosure {
 
 
 
-/* ── css/header.css ── */
+/* ── Section: header ── */
 /* ==========================================================================
    Header & Navigation (Fixed Full-Width Glass Header)
    ========================================================================== */
@@ -367,7 +367,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/hero.css ── */
+/* ── Section: hero ── */
 /* ==========================================================================
    Hero Section - ZoneUp Fullscreen Video Hero
    ========================================================================== */
@@ -778,7 +778,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 }
 
 
-/* ── css/create-zoneup.css ── */
+/* ── Section: create-zoneup ── */
 /* ==========================================================================
    Create for ZoneUp Section (Home Page Featured Section)
    ========================================================================== */
@@ -1034,9 +1034,9 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/showcase.css ── */
+/* ── Section: showcase ── */
 /* ==========================================================================
-   Showcase Section - 3 Alternating Framer Rows with ZoneUp Gradient
+   Showcase Section - 5 Alternating Framer Rows with ZoneUp Gradient
    ========================================================================== */
 
 .showcase-section {
@@ -1394,7 +1394,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/targeting.css ── */
+/* ── Section: targeting ── */
 /* ==========================================================================
    Targeting Section - Audience & Interest Auto-Scrolling Chips Portal
    ========================================================================== */
@@ -1646,7 +1646,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/features.css ── */
+/* ── Section: features ── */
 /* ==========================================================================
    Features / Authenticity Section - Black Theme
    "ZoneUp is where people stay real" 3-Column Story Layout
@@ -1937,7 +1937,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/faq.css ── */
+/* ── Section: faq ── */
 /* ==========================================================================
    FAQ Section - Black Theme (Clean White & Monochrome)
    ========================================================================== */
@@ -2148,7 +2148,7 @@ body:not(:has(.hero)):not(.post-guidance-page):not(.legal-page-body) .hamburger 
 
 
 
-/* ── css/footer.css ── */
+/* ── Section: footer ── */
 /* ==========================================================================
    Footer & Parallax Banner Section - Black Theme
    Refined Modern Layout with Ambient Glow & Rich Balance
